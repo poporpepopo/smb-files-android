@@ -473,7 +473,7 @@ class SmbDocumentsProvider : DocumentsProvider() {
                 if (share.folderExists(src)) {
                     share.openDirectory(
                         src,
-                        EnumSet.of(AccessMask.GENERIC_ALL),
+                        EnumSet.of(AccessMask.DELETE),
                         null,
                         SMB2ShareAccess.ALL,
                         SMB2CreateDisposition.FILE_OPEN,
@@ -482,7 +482,7 @@ class SmbDocumentsProvider : DocumentsProvider() {
                 } else {
                     share.openFile(
                         src,
-                        EnumSet.of(AccessMask.GENERIC_ALL),
+                        EnumSet.of(AccessMask.DELETE),
                         null,
                         SMB2ShareAccess.ALL,
                         SMB2CreateDisposition.FILE_OPEN,
